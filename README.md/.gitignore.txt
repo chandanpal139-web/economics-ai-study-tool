@@ -1,0 +1,33 @@
+# Economics AI Study Tool
+
+An interactive study tool inspired by NotebookLM.
+
+## Features
+- Ask questions from an Economics chapter PDF
+- Student–Teacher dialogue simulation
+- OCR-based chapter understanding
+- Video summaries with exam tips
+
+## Tech Stack
+- Python (Flask)
+- HTML, CSS, JavaScript
+- OCR (Tesseract)
+- PDF processing
+
+## Setup Instructions
+1. Clone the repo
+2. Go to backend folder
+3. Activate virtual environment
+4. Run `python app.py`
+5. Open http://127.0.0.1:5000
+
+## Demo
+Local demo via Flask server
+
+This tool is built using the Economics chapter PDF and YouTube videos
+provided in the assignment, similar to how NotebookLM builds learning
+on top of existing resources.
+
+
+## Author
+Chandan Pal

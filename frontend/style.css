@@ -1,0 +1,15 @@
+body {
+    font-family: Arial;
+    padding: 20px;
+}
+
+textarea {
+    width: 90%;
+    height: 80px;
+}
+
+#answer, #dialogue {
+    background: #f4f4f4;
+    padding: 10px;
+    margin-top: 10px;
+}
